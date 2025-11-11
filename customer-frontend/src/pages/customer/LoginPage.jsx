@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import logoImage from '../assets/img/drip-n-style.jpg';
+import logo from "../../assets/img/drip-n-style.jpg";
+
 
 const LoginPage = () => {
   const [email, setEmail] = useState('');
@@ -28,9 +29,9 @@ const LoginPage = () => {
         {/* Logo */}
         <div className="w-20 h-20 bg-[#ffeb3b] rounded-full flex justify-center items-center mx-auto mb-4 overflow-hidden shadow-md">
           <img
-            src={logoImage}
+            src={logo}
             alt="Drip N Style Logo"
-            className="w-full h-full object-cover"
+            className="object-cover w-full h-full"
           />
         </div>
 
@@ -41,7 +42,7 @@ const LoginPage = () => {
         {/* Login Form */}
         <form onSubmit={handleSubmit} className="flex flex-col text-left">
           {/* Email */}
-          <label htmlFor="email" className="mb-2 font-semibold text-sm text-black">
+          <label htmlFor="email" className="mb-2 text-sm font-semibold text-black">
             Email
           </label>
           <input
@@ -56,7 +57,7 @@ const LoginPage = () => {
           />
 
           {/* Password */}
-          <label htmlFor="password" className="mb-2 font-semibold text-sm text-black">
+          <label htmlFor="password" className="mb-2 text-sm font-semibold text-black">
             Password
           </label>
           <div className="relative flex items-center mb-5">
@@ -110,7 +111,7 @@ const LoginPage = () => {
         </div>
 
         {/* Sign up link */}
-        <p className="mt-6 text-sm text-gray-800 text-center">
+        <p className="mt-6 text-sm text-center text-gray-800">
           Don’t have an account?{' '}
           <Link
             to="/register"

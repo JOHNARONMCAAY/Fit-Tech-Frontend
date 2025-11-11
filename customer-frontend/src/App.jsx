@@ -1,15 +1,17 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import LoginPage from "./pages/LoginPage.jsx";
-import RegisterPage from "./pages/RegisterPage.jsx";
+
+// Import Admin Page
+import AdminDashboardPage from "./pages/admin/AdminDashboardPage.jsx";
 
 function App() {
   return (
     <Router>
-      <Routes>
-        <Route path="/" element={<LoginPage />} />
-        <Route path="/register" element={<RegisterPage />} />
-      </Routes>
+      <div className="w-screen min-h-screen bg-gray-100">
+        <Routes>
+          <Route path="/" element={<AdminDashboardPage />} />
+        </Routes>
+      </div>
     </Router>
   );
 }
